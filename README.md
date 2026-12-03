@@ -4,9 +4,11 @@ Official, signed releases of **ReignovaKnowledge** for customer-managed Docker d
 This repository contains no source code: each [release](../../releases) provides the
 deployment bundle, and the container images are published to GitHub Container Registry.
 
-> **Licence required.** Running ReignovaKnowledge requires a valid ReignovaKnowledge
-> Licence Key issued by Reignova Technologies and is subject to your agreement with
-> Reignova. <!-- TODO(Reignova): replace with or link to the official EULA. -->
+> **Licence required.** ReignovaKnowledge is proprietary software of Reignova Technologies.
+> Running it requires a valid ReignovaKnowledge Licence Key issued by Reignova Technologies,
+> and all use is governed by your licence agreement with Reignova Technologies. Downloading
+> a release grants no rights to use it without that agreement. For licensing terms, contact
+> [info@reignovatechnologies.com](mailto:info@reignovatechnologies.com).
 
 ## What a release contains
 
@@ -66,4 +68,11 @@ SHA-256 fingerprint of `cosign.pub`: `bbc03414d00bd190a8a8427f3f666572b0a92d9e6d
 
 ## Support
 
-<!-- TODO(Reignova): support contact, e.g. support@reignovatechnologies.com and portal URL. -->
+Reignova Technologies
+
+- Email: [info@reignovatechnologies.com](mailto:info@reignovatechnologies.com)
+- Website: [reignovatechnologies.com](https://reignovatechnologies.com)
+
+When reporting an issue, include your ReignovaKnowledge version and the diagnostics bundle
+from `scripts/diagnostics.sh` (it contains no secrets or customer content). Never send your
+Licence Key, `.env` or `secrets/` files.
