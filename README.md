@@ -55,7 +55,14 @@ secrets or backups), then run `scripts/upgrade.sh`. See `docs/upgrade-guide.md` 
 
 This key signs releases only. It is unrelated to the key Reignova Pay uses to sign licences.
 
-_The public key and its fingerprint are published here together with the first release._
+```
+-----BEGIN PUBLIC KEY-----
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEx1dkpc5J1p3lOG07n7y5LVqD26HU
+pl3OED5sIuVGkeSgafN8MIyOZkkcxIbdqKr+jqXHZaeB3qlTUHITI0Letw==
+-----END PUBLIC KEY-----
+```
+
+SHA-256 fingerprint of `cosign.pub`: `bbc03414d00bd190a8a8427f3f666572b0a92d9e6d562ee8e5890a3c64b96ef2`
 
 ## Support
 
